@@ -4,7 +4,7 @@ Preparação documental pelo advogado dos interessados em divórcio, união est�
 
 ## Instalação no Cowork
 
-No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/sbroggioadv/familia-extrajudicial-os-marketplace`. Instale **familia-extrajudicial-os**, abra uma conversa e execute `/familia-extrajudicial-install` para configurar; use `/familia-extrajudicial-master` para conduzir o trabalho.
+No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/Ia-Combativa-Market-Place/familia-extrajudicial-os-marketplace`. Instale **familia-extrajudicial-os**, abra uma conversa e execute `/familia-extrajudicial-install` para configurar; use `/familia-extrajudicial-master` para conduzir o trabalho.
 
 O repositório foi preparado localmente; a URL ficará disponível após a publicação pelo titular.
 
